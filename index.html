@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prasanta Kumar Roy</title>
+<meta name="description" content="Dr. Prasanta Kumar Roy, Assistant Professor, Department of Computer Science and Engineering, Siliguri Institute of Technology. Research on authentication and key-agreement protocols for IoT, vehicular, drone, mobile and cellular networks.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%231f3a5f'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='24' font-weight='700' text-anchor='middle' fill='%23fff'%3EPKR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<script>(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+<style>
+:root{--bg:#fff;--text:#1f2328;--text-2:#333;--muted:#5f6670;--faint:#8a919a;--line:#e3e6ea;--accent:#1f3a5f;--link:#1a5fa8;--hover:#b5651d;--bg-soft:#f6f7f9;--tag:#eef2f7;--nav-bg:rgba(255,255,255,.97);--strip:#1f3a5f;--strip-text:#e9eef5;color-scheme:light}
+[data-theme="dark"]{--bg:#121417;--text:#e6e8eb;--text-2:#cdd1d6;--muted:#9aa1ab;--faint:#6f7781;--line:#2b3037;--accent:#8fb4e3;--link:#6aaeff;--hover:#f0a85a;--bg-soft:#1a1e23;--tag:#1f2630;--nav-bg:rgba(18,20,23,.96);--strip:#0c1726;--strip-text:#b9c6d8;color-scheme:dark}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font:16px/1.6 'Lato',Verdana,Helvetica,sans-serif;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;transition:background .2s,color .2s}
+a{color:var(--link);text-decoration:none}
+a:hover,a:focus{color:var(--hover)}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+img{display:block;max-width:100%}
+.serif{font-family:'Source Serif 4',Georgia,'Times New Roman',serif}
+.skip{position:absolute;left:-999px;top:6px;background:#000;color:#fff;padding:6px 10px;z-index:99}
+.skip:focus{left:8px;color:#fff}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+/* institution strip + nav */
+.strip{background:var(--strip);color:var(--strip-text);font-size:13px;letter-spacing:.02em}
+.strip .wrap{height:32px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.strip span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav{position:sticky;top:0;z-index:20;background:var(--nav-bg);border-bottom:1px solid var(--line)}
+.nav .wrap{height:54px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.nav .home{font-family:'Source Serif 4',Georgia,serif;font-weight:600;color:var(--text);font-size:18px;white-space:nowrap}
+.nav-r{display:flex;align-items:center;gap:20px}
+.nav ul{list-style:none;display:flex;gap:20px}
+.nav ul a{color:var(--muted);font-size:15px}
+.nav ul a:hover,.nav ul a.on{color:var(--accent)}
+.nav ul a.on{box-shadow:inset 0 -2px 0 var(--accent)}
+.theme-btn{background:none;border:1px solid var(--line);border-radius:4px;width:32px;height:32px;display:grid;place-items:center;cursor:pointer;color:var(--text);font-size:15px;line-height:1}
+.theme-btn:hover{border-color:var(--accent);color:var(--accent)}
+
+main{padding:40px 0 30px}
+
+/* profile header */
+.profile{display:grid;grid-template-columns:200px 1fr;gap:36px;align-items:start;padding-bottom:30px;border-bottom:1px solid var(--line)}
+.profile img{width:200px;height:240px;object-fit:cover;object-position:50% 20%;border-radius:3px;border:1px solid var(--line)}
+.profile h1{font-family:'Source Serif 4',Georgia,serif;font-size:36px;font-weight:600;line-height:1.15;color:var(--text)}
+.profile .pos{margin-top:8px;font-size:17px}
+.profile .pos b{color:var(--accent)}
+.profile .pos div{color:var(--text-2)}
+.ct{display:grid;grid-template-columns:78px 1fr;gap:2px 12px;margin-top:16px;font-size:15px}
+.ct dt{color:var(--muted)}
+.plinks{margin-top:14px;font-size:15px;display:flex;flex-wrap:wrap;gap:4px 0}
+.plinks a{white-space:nowrap}
+.plinks a+a::before{content:"·";color:var(--faint);margin:0 9px}
+.stats{display:flex;flex-wrap:wrap;gap:0;margin-top:18px;border:1px solid var(--line);border-radius:4px;width:max-content;max-width:100%}
+.stats div{padding:8px 16px;border-right:1px solid var(--line);text-align:center;font-size:13px;color:var(--muted);line-height:1.3}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:'Source Serif 4',Georgia,serif;font-size:22px;color:var(--accent);font-weight:600}
+
+/* sections */
+section{padding-top:8px}
+h2{font-family:'Source Serif 4',Georgia,serif;font-size:25px;font-weight:600;color:var(--accent);margin:40px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--accent)}
+h2 small{font-family:'Lato',sans-serif;font-size:14px;font-weight:400;color:var(--faint);margin-left:10px}
+h3.sub{font-family:'Source Serif 4',Georgia,serif;font-size:19px;font-weight:600;margin:22px 0 6px;color:var(--text)}
+p.lead{margin-bottom:12px;text-align:justify;hyphens:auto}
+
+/* research areas */
+.areas{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.area{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:3px;padding:12px 16px;background:var(--bg)}
+.area h3{font-size:16.5px;font-weight:700;margin-bottom:4px}
+.area p{color:var(--text-2);font-size:15px;margin-bottom:6px}
+.area button{background:none;border:0;padding:0;font:inherit;font-size:14.5px;color:var(--link);cursor:pointer}
+.area button:hover{color:var(--hover)}
+
+/* news */
+.news{list-style:none}
+.news li{display:grid;grid-template-columns:70px 1fr;gap:14px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.news li:last-child{border-bottom:0}
+.news .d{font-weight:700;color:var(--muted)}
+
+/* publications */
+.toolbar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:4px 0 6px;font-size:14.5px}
+.toolbar .grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.toolbar .lbl{color:var(--muted);margin-right:2px}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--text-2);border-radius:3px;padding:2px 10px;font:inherit;font-size:14px;cursor:pointer}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.count{color:var(--muted);font-size:14px;margin-bottom:4px}
+ol.pubs{list-style:none}
+ol.pubs>li{display:grid;grid-template-columns:44px 1fr;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}
+ol.pubs>li:last-child{border-bottom:0}
+.pubs .no{font-weight:700;color:var(--accent);font-size:15px;padding-top:1px}
+.pubs .t{font-weight:700;display:block;line-height:1.4}
+.pubs .au{color:var(--text-2)}
+.pubs .v{font-style:italic;color:var(--muted)}
+.pubs .tags{display:inline-flex;flex-wrap:wrap;gap:4px;margin-left:6px;vertical-align:1px}
+.pubs .tags span{font-size:12px;background:var(--tag);color:var(--muted);padding:0 7px;border-radius:2px;font-style:normal}
+.btns{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:3px;font-size:14.5px;align-items:center}
+.btns button{background:none;border:0;font:inherit;color:var(--link);cursor:pointer;padding:0}
+.btns button:hover{color:var(--hover)}
+.drop{display:none;margin-top:8px;padding:12px 14px;border:1px solid var(--line);border-radius:3px;background:var(--bg-soft);font-size:15px;color:var(--text-2)}
+.drop.open{display:block}
+pre.drop{font:13px/1.5 Consolas,Menlo,monospace;white-space:pre-wrap;word-break:break-word}
+.drop .src{display:block;margin-top:6px;font-size:13px;color:var(--faint)}
+
+/* mentoring */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+.gal figure{margin:0}
+.gal button{padding:0;border:1px solid var(--line);background:var(--bg-soft);aspect-ratio:4/3;overflow:hidden;cursor:zoom-in;border-radius:3px;width:100%;display:block}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{font-size:13px;color:var(--muted);margin-top:4px;line-height:1.35}
+
+/* appointments / education */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px 40px}
+ul.tl{list-style:none}
+ul.tl li{padding:8px 0 8px 16px;border-left:2px solid var(--line);position:relative}
+ul.tl li::before{content:"";position:absolute;left:-5px;top:15px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+ul.tl .when{display:block;font-size:14px;color:var(--muted)}
+ul.tl .role{color:var(--text-2)}
+.coauth{color:var(--text-2)}
+
+/* contact */
+.contact-box{display:grid;grid-template-columns:1fr 1fr;gap:20px 40px}
+.contact-box dl{display:grid;grid-template-columns:90px 1fr;gap:4px 12px}
+.contact-box dt{color:var(--muted)}
+
+footer{border-top:1px solid var(--line);margin-top:40px;color:var(--faint);font-size:14px}
+footer .wrap{padding-top:16px;padding-bottom:36px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+/* lightbox */
+dialog#lb{border:0;background:transparent;width:100vw;height:100vh;max-width:none;max-height:none}
+dialog#lb::backdrop{background:rgba(0,0,0,.88)}
+.lb-in{height:100%;display:grid;grid-template-rows:1fr auto;place-items:center;padding:24px}
+.lb-in img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain}
+.lb-bar{width:100%;max-width:960px;display:flex;justify-content:space-between;align-items:center;gap:16px;color:#eee;padding-top:12px;font-size:15px}
+.lb-bar button{background:none;border:1px solid #777;color:#eee;padding:5px 12px;border-radius:4px;cursor:pointer;font:inherit;font-size:14px}
+
+@media(max-width:820px){
+  .nav ul{gap:14px}.nav ul li.hide-sm{display:none}
+  .strip .r{display:none}
+}
+@media(max-width:640px){
+  .nav .home{font-size:16px}
+  .nav ul li.hide-xs{display:none}
+  .profile{grid-template-columns:minmax(0,1fr);gap:18px;text-align:left}
+  .stats{width:auto}
+  .stats div{flex:1 1 30%;border-bottom:1px solid var(--line)}
+  .nav ul li.hide-xxs{display:none}
+  .profile img{width:150px;height:180px}
+  .profile h1{font-size:29px}
+  .ct{grid-template-columns:64px 1fr}
+  .stats div{padding:6px 10px}
+  .areas,.two,.contact-box{grid-template-columns:1fr}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  ol.pubs>li{grid-template-columns:36px 1fr;gap:6px}
+  .news li{grid-template-columns:1fr;gap:0}
+  p.lead{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{.strip,.nav,.toolbar,.btns,.theme-btn,#mentoring,.gal{display:none!important}h2{break-after:avoid}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="strip"><div class="wrap"><span>Department of Computer Science &amp; Engineering · Siliguri Institute of Technology</span><span class="r">Sukna, Siliguri, West Bengal, India</span></div></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="home" href="#top">Prasanta Kumar Roy</a>
+    <div class="nav-r">
+      <ul id="navlinks">
+        <li class="hide-xs"><a href="#bio">Biography</a></li>
+        <li class="hide-sm"><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li class="hide-sm"><a href="#mentoring">Mentoring</a></li>
+        <li class="hide-sm"><a href="#appointments">Appointments</a></li>
+        <li class="hide-xxs"><a href="#contact">Contact</a></li>
+        <!-- TODO: add <li><a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a></li> once assets/cv.pdf exists -->
+      </ul>
+      <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch to dark mode" title="Dark / light mode">&#9790;</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <!-- ===== PROFILE HEADER ===== -->
+  <section class="profile" id="top">
+    <img src="assets/img/profile.jpg" alt="Portrait of Dr. Prasanta Kumar Roy" width="600" height="600">
+    <div>
+      <h1>Prasanta Kumar Roy, Ph.D.</h1>
+      <div class="pos">
+        <b>Assistant Professor</b>
+        <div>Department of Computer Science &amp; Engineering, Siliguri Institute of Technology</div>
+        <div><b>Adjunct Professor</b>, Korea University, Seoul, South Korea</div>
+      </div>
+      <dl class="ct">
+        <dt>Email</dt><dd><a href="mailto:prasanta201284@gmail.com">prasanta201284@gmail.com</a></dd>
+        <dt>Phone</dt><dd><a href="tel:+919832060059">+91 98320 60059</a></dd>
+        <dt>Address</dt><dd>Dept. of CSE, Siliguri Institute of Technology, Sukna, Siliguri, West Bengal 734 009</dd>
+      </dl>
+      <div class="plinks">
+        <a href="https://scholar.google.com/citations?user=a6KfDb8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://orcid.org/0000-0002-1267-5967" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://dblp.org/pid/241/0528.html" target="_blank" rel="noopener">DBLP</a>
+        <a href="https://www.scopus.com/authid/detail.uri?authorId=57202689919" target="_blank" rel="noopener">Scopus</a>
+        <a href="https://www.researchgate.net/profile/Prasanta-Roy-6" target="_blank" rel="noopener">ResearchGate</a>
+        <a href="https://www.linkedin.com/in/dr-prasanta-kumar-roy-b4024978/" target="_blank" rel="noopener">LinkedIn</a>
+        <!-- TODO: add CV link and official SIT faculty page link if available -->
+      </div>
+      <div class="stats" id="stats" aria-label="Publication counts"></div>
+    </div>
+  </section>
+
+  <!-- ===== BIOGRAPHY ===== -->
+  <section id="bio">
+    <h2>Biography</h2>
+    <p class="lead">Dr. Prasanta Kumar Roy is an Assistant Professor in the Department of Computer Science &amp; Engineering at Siliguri Institute of Technology, Sukna, Siliguri, West Bengal, and an Adjunct Professor at Korea University, Seoul (2025). Dr. Roy received the Ph.D. in Computer Science &amp; Engineering from the Indian Institute of Technology (ISM) Dhanbad, and earlier served as an Assistant Professor at BIT Mesra.</p>
+    <p class="lead">Dr. Roy&rsquo;s research is on the design and security analysis of lightweight authentication and key-agreement protocols for wireless and networked systems: vehicular and drone networks, the Internet of Things (including industrial and medical IoT), mobile and roaming users, cellular networks, and wireless sensor networks. The work has appeared in journals including <i>IEEE Transactions on Vehicular Technology</i>, <i>IEEE Transactions on Network and Service Management</i>, <i>Future Generation Computer Systems</i>, <i>Computer Networks</i>, <i>Internet of Things</i>, <i>Journal of Network and Computer Applications</i> and <i>The Journal of Supercomputing</i>.</p>
+    <!-- TODO: confirm wording with Dr. Roy; add Ph.D. year and the year of joining SIT. -->
+  </section>
+
+  <!-- ===== RESEARCH AREAS ===== -->
+  <section id="research">
+    <h2>Research Areas <small>select an area to see its papers</small></h2>
+    <div class="areas" id="areas"></div>
+  </section>
+
+  <!-- ===== RECENT UPDATES ===== -->
+  <section id="news">
+    <h2>Recent Updates</h2>
+    <ul class="news">
+      <li><span class="d">2026</span><span><a href="https://doi.org/10.1016/j.iot.2026.102116" target="_blank" rel="noopener"><i>PSEA-MIoT</i></a>, an authentication protocol for medical IoT, published in <i>Internet of Things</i>.</span></li>
+      <li><span class="d">2026</span><span><a href="https://doi.org/10.1109/TVT.2026.3674144" target="_blank" rel="noopener"><i>D2DAP</i></a>, a drone-to-drone authentication protocol, published in <i>IEEE Transactions on Vehicular Technology</i>.</span></li>
+      <li><span class="d">2026</span><span>Book chapter on authentication for IoT devices to access satellite networks, <i>Communications in Computer and Information Science</i>.</span></li>
+      <li><span class="d">2025</span><span>Appointed Adjunct Professor at Korea University, Seoul.</span></li>
+      <li><span class="d">2025</span><span><a href="https://doi.org/10.1016/j.future.2024.107520" target="_blank" rel="noopener"><i>ZeroVCS</i></a>, authentication for zero-trust vehicular communication, published in <i>Future Generation Computer Systems</i>.</span></li>
+      <!-- TODO: add newer items with month + year (talks, new papers, student graduations). -->
+    </ul>
+  </section>
+
+  <!-- ===== PUBLICATIONS ===== -->
+  <section id="publications">
+    <h2>Publications <small>source: <a href="https://orcid.org/0000-0002-1267-5967" target="_blank" rel="noopener">ORCID</a> and Crossref · see also <a href="https://scholar.google.com/citations?user=a6KfDb8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></small></h2>
+    <div class="toolbar">
+      <div class="grp" id="f-type"><span class="lbl">Type:</span></div>
+      <div class="grp" id="f-topic"><span class="lbl">Area:</span></div>
+    </div>
+    <p class="count" id="pub-count" aria-live="polite"></p>
+    <div id="pub-list"><noscript><p>Please enable JavaScript to see the list, or open <a href="https://orcid.org/0000-0002-1267-5967">ORCID</a>.</p></noscript></div>
+    <!--
+      NOT added: 6 papers from the old page that are not on ORCID (fog computing IoT, WBAN, smart homes AINA,
+      three-factor WSN, two-factor WSN, IJCS mobile global communications). TODO: ask Dr. Roy if they are real.
+      TODO: add abstracts for the Elsevier/Springer papers (publishers do not share them through open APIs).
+      TODO: add [PDF] links (author copies) where allowed. Add patents if any.
+    -->
+  </section>
+
+  <!-- ===== MENTORING ===== -->
+  <section id="mentoring">
+    <h2>Student Mentoring</h2>
+    <p class="lead">Dr. Roy mentors undergraduate student teams at Siliguri Institute of Technology in research projects and technical competitions.</p>
+    <!-- TODO: add Ph.D./M.Tech students and alumni (name, topic, year), and the exact event name for photos 3 and 4. -->
+    <div class="gal">
+      <figure><button data-lb="assets/img/gallery-4.jpg" data-cap="Smart India Hackathon, Siliguri Institute of Technology." aria-label="Enlarge photo: Smart India Hackathon"><img src="assets/img/gallery-4.jpg" alt="Faculty and student teams at the Smart India Hackathon, Siliguri Institute of Technology" loading="lazy"></button><figcaption>Smart India Hackathon, SIT</figcaption></figure>
+      <figure><button data-lb="assets/img/gallery-3.jpg" data-cap="With student team TrustVitals after the Ideathon." aria-label="Enlarge photo: Ideathon team TrustVitals"><img src="assets/img/gallery-3.jpg" alt="Student team TrustVitals with certificates and awards" loading="lazy"></button><figcaption>Ideathon, team TrustVitals</figcaption></figure>
+      <figure><button data-lb="assets/img/gallery-1.jpg" data-cap="With a student team and their award." aria-label="Enlarge photo: student team with award"><img src="assets/img/gallery-1.jpg" alt="Faculty members with a student team holding an award" loading="lazy"></button><figcaption>Student team with award</figcaption></figure>
+      <figure><button data-lb="assets/img/gallery-2.jpg" data-cap="With a student team and their award." aria-label="Enlarge photo: student team in the department corridor"><img src="assets/img/gallery-2.jpg" alt="Student team with an award in a department corridor" loading="lazy"></button><figcaption>Student team with award</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ===== APPOINTMENTS & EDUCATION ===== -->
+  <section id="appointments">
+    <h2>Appointments &amp; Education</h2>
+    <div class="two">
+      <div>
+        <h3 class="sub">Academic Appointments</h3>
+        <ul class="tl">
+          <li><span class="when">2025 – present</span><b>Adjunct Professor</b><br><span class="role">Korea University, Seoul, South Korea</span></li>
+          <li><span class="when"><!-- TODO: start year -->Present</span><b>Assistant Professor</b>, Dept. of Computer Science &amp; Engineering<br><span class="role">Siliguri Institute of Technology</span></li>
+          <li><span class="when"><!-- TODO: years -->Earlier</span><b>Assistant Professor</b><br><span class="role">BIT Mesra</span></li>
+          <!-- TODO: old page also listed "MANIT Bhopal — Former Position". Add the exact role and years if correct. -->
+        </ul>
+      </div>
+      <div>
+        <h3 class="sub">Education</h3>
+        <ul class="tl">
+          <li><span class="when"><!-- TODO: year -->&nbsp;</span><b>Ph.D.</b>, Computer Science &amp; Engineering<br><span class="role">Indian Institute of Technology (ISM) Dhanbad</span></li>
+          <!-- TODO: add M.Tech / B.Tech (institute, year). -->
+        </ul>
+      </div>
+    </div>
+    <h3 class="sub">Co-authors</h3>
+    <p class="coauth">Ansuman Bhattacharya · Krittibas Parai · Pankaj Kumar · SK Hafizul Islam · Tarachand Amgoth · A. Sai Venkateshwar Rao · Rakesh Salam · Prashant Sahu · Sathi Ball · Bipin Kumar · Dharani Parvathaneni · Krishnendu Kottakkal Sugathan · Indranil Roy · A. Hasnat · S. Ray · M. Dasgupta</p>
+    <!-- TODO sections to add when data is available: Funded Projects / Grants, Teaching (courses, semesters), Awards & Honors, Professional Service (reviewer, editor, talks). -->
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-box">
+      <dl>
+        <dt>Email</dt><dd><a href="mailto:prasanta201284@gmail.com">prasanta201284@gmail.com</a></dd>
+        <dt>Phone</dt><dd><a href="tel:+919832060059">+91 98320 60059</a></dd>
+        <dt>Address</dt><dd>Department of Computer Science &amp; Engineering<br>Siliguri Institute of Technology<br>Sukna, Siliguri, West Bengal 734 009, India</dd>
+        <!-- TODO: add office room number / office hours if wanted. -->
+      </dl>
+      <dl>
+        <dt>Profiles</dt><dd><a href="https://scholar.google.com/citations?user=a6KfDb8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><br><a href="https://orcid.org/0000-0002-1267-5967" target="_blank" rel="noopener">ORCID 0000-0002-1267-5967</a><br><a href="https://dblp.org/pid/241/0528.html" target="_blank" rel="noopener">DBLP</a> · <a href="https://www.scopus.com/authid/detail.uri?authorId=57202689919" target="_blank" rel="noopener">Scopus</a> · <a href="https://www.researchgate.net/profile/Prasanta-Roy-6" target="_blank" rel="noopener">ResearchGate</a></dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Prasanta Kumar Roy · Siliguri Institute of Technology</span>
+    <span>Last updated: December 2026</span>
+  </div>
+</footer>
+
+<dialog id="lb" aria-label="Photo viewer">
+  <div class="lb-in">
+    <img id="lb-img" alt="">
+    <div class="lb-bar"><span id="lb-cap"></span><button type="button" id="lb-close">Close</button></div>
+  </div>
+</dialog>
+
+<script>
+/* ===================================================================
+   DATA: edit here to add or change papers and research areas.
+   type:   "journal" | "conference" | "chapter" | "patent"
+   topics: keys from AREAS below (a paper can have more than one)
+   abs:    official abstract (optional)
+   =================================================================== */
+var ME = ["Prasanta Kumar Roy", "P. K. Roy"];
+
+var AREAS = [
+  {key:"veh",  name:"Vehicular & Drone Networks",  text:"Authentication without a trusted authority for zero-trust vehicular communication, and drone-to-drone authentication using threshold cryptography and physical unclonable functions (PUFs)."},
+  {key:"iot",  name:"IoT, Industrial & Medical IoT", text:"Secure and efficient authentication for the Industrial IoT with a distributed control plane, medical IoT data transmission, IoT-enabled LTE systems, and IoT devices accessing satellite networks."},
+  {key:"mob",  name:"Mobile & Roaming Users",      text:"Anonymous, untraceable user authentication for global roaming services and global mobility networks, and privacy-preserving authentication for location-based services."},
+  {key:"cell", name:"Cellular Networks",           text:"Fast handover authentication for densely deployed small-cell networks, and deep learning-based authentication for LTE systems."},
+  {key:"wsn",  name:"Sensor Networks & SDN",       text:"Software-defined networking-based authentication for real-time data transfer in industrial wireless sensor networks, and user authentication with session keys in WSNs."},
+  {key:"oth",  name:"Multi-server & Other",        text:"Group key-based lightweight mutual authentication and key agreement for multi-server environments, and content dissemination in content-centric networks."}
+];
+
+var PUBS = [
+  // ---- Journal articles ----
+  {type:"journal", year:2026, key:"kumar2026pseamiot", topics:["iot"], title:"PSEA-MIoT: A physically secure and energy-efficient authentication protocol for real-time data transmission in medical IoT environments", authors:["Pankaj Kumar","Prasanta Kumar Roy","Krittibas Parai"], journal:"Internet of Things", vol:"40", pages:"102116", doi:"10.1016/j.iot.2026.102116"},
+  {type:"journal", year:2026, key:"parai2026d2dap", topics:["veh"], title:"D2DAP: Provably Secure and Efficient Drone-to-Drone Authentication Protocol Using Threshold Cryptography and PUF", authors:["Krittibas Parai","Prasanta Kumar Roy","Pankaj Kumar","SK Hafizul Islam"], journal:"IEEE Transactions on Vehicular Technology", vol:"75", no:"8", pages:"17993–18005", doi:"10.1109/TVT.2026.3674144",
+   abs:"Drone-to-Drone (D2D) communication has significant applications in many real-time monitoring and surveillance systems. However, communication security and efficiency are crucial for ensuring confidentiality, integrity, and availability in such systems. Physical security of drones is also an essential requirement, as they typically operate in hostile environments. Traditional authentication systems incorporate a trusted third party, known as a ground station, to facilitate secure communication. However, the inclusion of a third party introduces additional delays and increases overall communication latency. Moreover, this approach may lead to availability issues at the ground station if a large number of D2D communications occur simultaneously. This article presents a robust and efficient D2D authentication protocol, called D2DAP, as a countermeasure. It employs a (2, n)-threshold scheme to preserve system security and privacy. The protocol ensures the physical security of drones by integrating a Physical Unclonable Function (PUF). By eliminating third-party involvement, D2DAP significantly reduces communication delay and improves system efficiency during the D2D authentication process. The security and privacy properties of D2DAP are validated using formal, informal, and automated tool-based security analyses. Furthermore, its real-time performance is evaluated on a hardware-based model across various security levels, demonstrating remarkable results."},
+  {type:"journal", year:2025, key:"roy2025zerovcs", topics:["veh"], title:"ZeroVCS: An efficient authentication protocol without trusted authority for zero-trust vehicular communication systems", authors:["Prasanta Kumar Roy","Pankaj Kumar","Ansuman Bhattacharya"], journal:"Future Generation Computer Systems", vol:"163", pages:"107520", doi:"10.1016/j.future.2024.107520"},
+  {type:"journal", year:2024, key:"rao2024deep", topics:["iot","cell"], title:"A deep learning-based authentication protocol for IoT-enabled LTE systems", authors:["A. Sai Venkateshwar Rao","Prasanta Kumar Roy","Tarachand Amgoth","Ansuman Bhattacharya"], journal:"Future Generation Computer Systems", vol:"154", pages:"451–464", doi:"10.1016/j.future.2024.01.014"},
+  {type:"journal", year:2023, key:"roy2023anonymity", topics:["mob"], title:"An anonymity-preserving mobile user authentication protocol for global roaming services", authors:["Prasanta Kumar Roy","Ansuman Bhattacharya"], journal:"Computer Networks", vol:"221", pages:"109532", doi:"10.1016/j.comnet.2022.109532"},
+  {type:"journal", year:2023, key:"salam2023dciiot", topics:["iot"], title:"DC-IIoT: A Secure and Efficient Authentication Protocol for Industrial Internet-of-Things Based on Distributed Control Plane", authors:["Rakesh Salam","Prasanta Kumar Roy","Ansuman Bhattacharya"], journal:"Internet of Things", vol:"22", pages:"100782", doi:"10.1016/j.iot.2023.100782"},
+  {type:"journal", year:2022, key:"roy2022fasthand", topics:["cell"], title:"FastHand: A fast handover authentication protocol for densely deployed small-cell networks", authors:["Prasanta Kumar Roy","Prashant Sahu","Ansuman Bhattacharya"], journal:"Journal of Network and Computer Applications", vol:"205", pages:"103435", doi:"10.1016/j.jnca.2022.103435"},
+  {type:"journal", year:2022, key:"roy2022sdiwsn", topics:["wsn","iot"], title:"SDIWSN: A Software-Defined Networking-Based Authentication Protocol for Real-Time Data Transfer in Industrial Wireless Sensor Networks", authors:["Prasanta Kumar Roy","Ansuman Bhattacharya"], journal:"IEEE Transactions on Network and Service Management", vol:"19", no:"3", pages:"3465–3477", doi:"10.1109/TNSM.2022.3173975",
+   abs:"Privacy and security are the key issues in Industrial Wireless Sensor Networks (IWSN) as the wireless sensor nodes are typically deployed in a hostile environment (i.e., in a remote location where minimum or no human intervention is required) and can be easily compromised by an attacker. Several protocols have been proposed to address these issues. However, none of them can fulfill the required privacy and security goals. Additionally, the traditional network architecture presents a performance bottleneck due to the rapidly increasing traffic volume and heterogeneous sensor nodes. Hence, the existing architecture needs to be upgraded accordingly. In this article, we propose a Software-Defined Networking (SDN)-based authentication protocol for real-time data transfer in IWSN, called SDIWSN. SDIWSN puts the management and control functions of the network into a set of logically centralized SDN controllers, thus providing a global view of the network. SDIWSN achieves several privacy and security requirements such as anonymity, unlinkability, mutual authentication, key agreement, forward secrecy and robustness against passive and active attacks. Moreover, SDIWSN provides a simple velocity-based strategy to detect cloning attacks. We validate the privacy and security features of SDIWSN using formal and informal verification. Finally, the efficiency of SDIWSN is measured through a performance-based comparison."},
+  {type:"journal", year:2022, key:"roy2022roaming", topics:["mob"], title:"Secure and Authentic Anonymous Roaming Service", authors:["Prasanta Kumar Roy","Ansuman Bhattacharya"], journal:"Wireless Personal Communications", vol:"125", no:"1", pages:"819–839", doi:"10.1007/s11277-022-09579-0"},
+  {type:"journal", year:2022, key:"roy2022maka", topics:["oth"], title:"A group key-based lightweight Mutual Authentication and Key Agreement (MAKA) protocol for multi-server environment", authors:["Prasanta Kumar Roy","Ansuman Bhattacharya"], journal:"The Journal of Supercomputing", vol:"78", no:"4", pages:"5903–5930", doi:"10.1007/s11227-021-04114-7"},
+  {type:"journal", year:2022, key:"roy2022makacorr", topics:["oth"], title:"Correction to: A group key-based lightweight Mutual Authentication and Key Agreement (MAKA) protocol for multi-server environment", authors:["Prasanta Kumar Roy","Ansuman Bhattacharya"], journal:"The Journal of Supercomputing", vol:"78", no:"4", pages:"5931–5932", doi:"10.1007/s11227-021-04144-1"},
+  {type:"journal", year:2021, key:"roy2021desync", topics:["mob"], title:"Desynchronization resistant privacy preserving user authentication protocol for location based services", authors:["Prasanta Kumar Roy","Ansuman Bhattacharya"], journal:"Peer-to-Peer Networking and Applications", vol:"14", no:"6", pages:"3619–3633", doi:"10.1007/s12083-021-01194-3"},
+  {type:"journal", year:2021, key:"roy2021untrace", topics:["mob"], title:"Secure and efficient authentication protocol with user untraceability for global roaming services", authors:["Prasanta Kumar Roy","Ansuman Bhattacharya"], journal:"Wireless Networks", vol:"27", no:"8", pages:"5189–5206", doi:"10.1007/s11276-021-02800-1"},
+  // ORCID lists DOI 10.3923/jeasci.2018.3294.3298, but Crossref does not resolve it, so no DOI link. TODO: check.
+  {type:"journal", year:2018, key:"roy2018ccn", topics:["oth"], title:"Energy efficient content dissemination architecture for Content Centric Network", authors:["P. K. Roy","S. Ray","M. Dasgupta"], journal:"Journal of Engineering and Applied Sciences", vol:"13", no:"Special Issue 3", pages:"3294–3298"},
+  // ---- Conference papers ----
+  {type:"conference", year:2019, key:"roy2019comsnets", topics:["mob"], title:"Secure and Efficient Anonymous Authentication Protocol for Global Roaming Services", authors:["Prasanta Kumar Roy","Ansuman Bhattacharya"], booktitle:"2019 11th International Conference on Communication Systems & Networks (COMSNETS)", pages:"9–14", doi:"10.1109/COMSNETS.2019.8711474",
+   abs:"An important contribution of ubiquitous GLobal MObility NETwork (GLOMONET) is to provide global roaming services. However, the underlying strategy shows several challenges to be achieved such as user anonymity, authenticity, security and low computation cost. Several approaches have been proposed in recent research to address these issues. Unfortunately, some of them still failed to achieve desired security and design features. This article presents a secure and efficient anonymous authentication protocol for global roaming services based on Elliptic Curve Cryptography (ECC). The protocol is formally verified using widely accepted AVISPA tool which ensures its ability to resist various security attacks. Additionally, the informal security analysis of the protocol is carried out based on individual features. The performance analysis section at the end of this article shows that the proposed protocol achieves low computation cost as compared to several recently proposed protocols and thus, making it more suitable for lightweight practical applications of roaming services over GLOMONET."},
+  {type:"conference", year:2017, key:"roy2017icrcicn", topics:["mob"], title:"A new enhanced secure anonymous communication with authentication and session key agreement in global mobility network", authors:["Prasanta Kumar Roy","Krittibas Parai","Sathi Ball","Bipin Kumar"], booktitle:"2017 Third International Conference on Research in Computational Intelligence and Communication Networks (ICRCICN)", pages:"109–113", doi:"10.1109/ICRCICN.2017.8234490",
+   abs:"Recently, several protocols have been proposed to accomplish user authenticity with proper session key establishment in Global Mobility Network. Unfortunately, some of them still suffer from various security threats and high computational complexity. This article demonstrates a new enhanced two-factor authentication scheme for secure anonymous communication to mutually authenticate the communicating parties and to establish a proper session key between them. The major contributions of this article are 1) to achieve all kind of security goals and 2) to effectively reduce the computational complexity. The underlying construction is developed using Elliptic Curve Cryptography (ECC) along with light-weight processes to ensure the resistibility against well-known security threats and improved computational complexity. The protocol is implemented using HLPSL and formally validated using AVISPA to ensure that it has the ability to withstand several attacks. We have also compared the computational complexity of our protocol with some existing protocols to prove its efficiency."},
+  // ---- Book chapters ----
+  {type:"chapter", year:2026, key:"parvathaneni2026satellite", topics:["iot"], title:"Authentication for IoT Devices to Access Satellite Networks", authors:["Dharani Parvathaneni","Krishnendu Kottakkal Sugathan","Prasanta Kumar Roy","Ansuman Bhattacharya","Indranil Roy"], booktitle:"Communications in Computer and Information Science", pages:"171–188", doi:"10.1007/978-3-032-14893-3_13"},
+  // TODO: 2025 CRC Press chapter "Analyzing the effectiveness of authentication scheme for traffic-related messages exchange in VANET",
+  //       in "Intelligent Computing and Communication Techniques" (book DOI 10.1201/9781003530190). Chapter authors not found; add when known.
+  {type:"chapter", year:2019, key:"roy2019aisc", topics:["mob"], title:"Secure Anonymous Session Key Agreement Between Trusted Users in Global Mobility Network", authors:["Prasanta Kumar Roy","Sathi Ball","Krittibas Parai"], booktitle:"Advances in Intelligent Systems and Computing", pages:"189–197", doi:"10.1007/978-981-13-1540-4_19"},
+  {type:"chapter", year:2018, key:"roy2018wsn", topics:["wsn"], title:"User authentication with session key interchange for wireless sensor network", authors:["P. K. Roy","K. Parai","A. Hasnat"], booktitle:"Methodologies and Application Issues of Contemporary Computing Framework", pages:"153–165"}
+];
+
+/* ===================================================================
+   Rendering (no need to edit below)
+   =================================================================== */
+(function(){
+  var TYPES = [["journal","Journal Articles","J","Journals"],["conference","Conference Papers","C","Conferences"],["chapter","Book Chapters","B","Chapters"],["patent","Patents","P","Patents"]];
+  var areaName = {}; AREAS.forEach(function(a){ areaName[a.key] = a.name; });
+  var state = {type:"all", topic:"all"};
+
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+  function venue(p){
+    var v = p.journal || p.booktitle || "";
+    if (p.vol) v += ", Vol. " + p.vol + (p.no ? "(" + p.no + ")" : "");
+    if (p.pages) v += ", " + (p.pages.indexOf("–") > -1 ? "pp. " : "p. ") + p.pages;
+    return v;
+  }
+  function bib(p){
+    var kind = p.type === "conference" ? "inproceedings" : p.type === "chapter" ? "incollection" : "article";
+    var f = [["title", p.title], ["author", p.authors.join(" and ")]];
+    if (p.journal) f.push(["journal", p.journal]);
+    if (p.booktitle) f.push(["booktitle", p.booktitle]);
+    if (p.vol) f.push(["volume", p.vol]);
+    if (p.no) f.push(["number", p.no]);
+    if (p.pages) f.push(["pages", p.pages.replace("–", "--")]);
+    f.push(["year", p.year]);
+    if (p.doi) f.push(["doi", p.doi]);
+    return "@" + kind + "{" + p.key + ",\n" + f.map(function(x){return "  " + x[0] + " = {" + x[1] + "}";}).join(",\n") + "\n}";
+  }
+
+  // Number each paper inside its type: newest = highest number (J14 ... J1)
+  TYPES.forEach(function(t){
+    var list = PUBS.filter(function(p){return p.type === t[0];});
+    list.forEach(function(p, i){ p.label = t[2] + (list.length - i); });
+  });
+
+  // Stats row (counted from the list above)
+  var stats = '<div><b>' + PUBS.length + '</b>publications</div>';
+  TYPES.forEach(function(t){
+    var n = PUBS.filter(function(p){return p.type === t[0];}).length;
+    if (n) stats += '<div><b>' + n + '</b>' + t[1].toLowerCase() + '</div>';
+  });
+  var yrs = PUBS.map(function(p){return p.year;});
+  stats += '<div><b>' + Math.min.apply(null, yrs) + '–' + Math.max.apply(null, yrs) + '</b>publication years</div>';
+  document.getElementById("stats").innerHTML = stats;
+
+  // Research area boxes
+  document.getElementById("areas").innerHTML = AREAS.map(function(a){
+    var n = PUBS.filter(function(p){return p.topics.indexOf(a.key) > -1;}).length;
+    return '<div class="area"><h3>' + esc(a.name) + '</h3><p>' + esc(a.text) + '</p><button type="button" data-area="' + a.key + '">View ' + n + ' paper' + (n === 1 ? '' : 's') + ' &rarr;</button></div>';
+  }).join("");
+
+  // Filter chips
+  function chips(el, items, field){
+    el.insertAdjacentHTML("beforeend", items.map(function(it){
+      return '<button type="button" class="chip" data-f="' + field + '" data-v="' + it[0] + '" aria-pressed="' + (it[0] === "all") + '">' + esc(it[1]) + '</button>';
+    }).join(""));
+  }
+  chips(document.getElementById("f-type"), [["all","All"]].concat(TYPES.filter(function(t){return PUBS.some(function(p){return p.type === t[0];});}).map(function(t){return [t[0], t[3]];})), "type");
+  chips(document.getElementById("f-topic"), [["all","All"]].concat(AREAS.map(function(a){return [a.key, a.name];})), "topic");
+
+  function render(){
+    var html = "", shown = 0, n = 0;
+    TYPES.forEach(function(t){
+      if (state.type !== "all" && state.type !== t[0]) return;
+      var list = PUBS.filter(function(p){ return p.type === t[0] && (state.topic === "all" || p.topics.indexOf(state.topic) > -1); });
+      if (!list.length) return;
+      html += '<h3 class="sub">' + t[1] + '</h3><ol class="pubs">';
+      list.forEach(function(p){
+        n++; shown++;
+        var au = p.authors.map(function(a){return ME.indexOf(a) > -1 ? "<b>" + esc(a) + "</b>" : esc(a);}).join(", ");
+        var tags = '<span class="tags">' + p.topics.map(function(k){return '<span>' + esc(areaName[k]) + '</span>';}).join("") + '</span>';
+        var btns = "";
+        if (p.abs) btns += '<button type="button" data-open="a' + n + '" aria-expanded="false">[Abstract]</button>';
+        if (p.pdf) btns += '<a href="' + esc(p.pdf) + '" target="_blank" rel="noopener">[PDF]</a>';
+        if (p.doi) btns += '<a href="https://doi.org/' + esc(p.doi) + '" target="_blank" rel="noopener">[DOI]</a>';
+        btns += '<button type="button" data-open="b' + n + '" aria-expanded="false">[BibTeX]</button>';
+        html += '<li><span class="no">[' + p.label + ']</span><div><span class="t">' + esc(p.title) + '</span><div class="au">' + au + '</div><div class="v">' + esc(venue(p)) + ', ' + p.year + tags + '</div><div class="btns">' + btns + '</div>' +
+          (p.abs ? '<div class="drop" id="a' + n + '">' + esc(p.abs) + '<span class="src">Abstract as published; via OpenAlex.</span></div>' : '') +
+          '<pre class="drop" id="b' + n + '">' + esc(bib(p)) + '</pre></div></li>';
+      });
+      html += '</ol>';
+    });
+    document.getElementById("pub-list").innerHTML = html || '<p class="count">No papers match this filter.</p>';
+    document.getElementById("pub-count").textContent = "Showing " + shown + " of " + PUBS.length + " publications" + (state.topic !== "all" ? " in " + areaName[state.topic] : "") + ". Newest first.";
+    document.querySelectorAll(".chip").forEach(function(c){ c.setAttribute("aria-pressed", state[c.getAttribute("data-f")] === c.getAttribute("data-v")); });
+  }
+  render();
+
+  document.addEventListener("click", function(e){
+    var c = e.target.closest(".chip");
+    if (c){ state[c.getAttribute("data-f")] = c.getAttribute("data-v"); render(); return; }
+    var a = e.target.closest("[data-area]");
+    if (a){ state.topic = a.getAttribute("data-area"); state.type = "all"; render(); document.getElementById("publications").scrollIntoView(); return; }
+    var o = e.target.closest("button[data-open]");
+    if (o){ var open = document.getElementById(o.getAttribute("data-open")).classList.toggle("open"); o.setAttribute("aria-expanded", open); }
+  });
+})();
+
+/* ===== Dark mode ===== */
+(function(){
+  var btn = document.getElementById("theme-btn"), root = document.documentElement;
+  function sync(){
+    var dark = root.getAttribute("data-theme") === "dark";
+    btn.innerHTML = dark ? "&#9788;" : "&#9790;";
+    btn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+    document.querySelector('meta[name="theme-color"]').setAttribute("content", dark ? "#121417" : "#ffffff");
+  }
+  sync();
+  btn.addEventListener("click", function(){
+    var t = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", t);
+    try { localStorage.setItem("theme", t); } catch(e) {}
+    sync();
+  });
+})();
+
+/* ===== Active nav link ===== */
+(function(){
+  var links = document.querySelectorAll("#navlinks a[href^='#']");
+  if (!("IntersectionObserver" in window)) return;
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if (!e.isIntersecting) return;
+      links.forEach(function(a){ a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id); });
+    });
+  }, {rootMargin: "-35% 0px -60% 0px"});
+  links.forEach(function(a){ var s = document.querySelector(a.getAttribute("href")); if (s) io.observe(s); });
+})();
+
+/* ===== Photo lightbox ===== */
+(function(){
+  var lb = document.getElementById("lb"), img = document.getElementById("lb-img"), cap = document.getElementById("lb-cap");
+  if (!lb.showModal) return;
+  document.addEventListener("click", function(e){
+    var b = e.target.closest("[data-lb]"); if (!b) return;
+    img.src = b.getAttribute("data-lb"); img.alt = b.querySelector("img") ? b.querySelector("img").alt : "";
+    cap.textContent = b.getAttribute("data-cap") || ""; lb.showModal();
+  });
+  document.getElementById("lb-close").addEventListener("click", function(){ lb.close(); });
+  lb.addEventListener("click", function(e){ if (e.target === lb || e.target.classList.contains("lb-in")) lb.close(); });
+})();
+</script>
+</body>
+</html>
